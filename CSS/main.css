@@ -250,7 +250,7 @@ ol {
   margin: 8px 0;
 }
 .pricing__card--data {
-  display: flex;  
+  display: flex;
   align-items: center;
   gap: 6px;
 }
@@ -278,4 +278,86 @@ ol {
 }
 .pricing__card--btn {
   width: 100%;
+}
+/* contact section styles */
+
+.contact__wrapper {
+  display: flex;
+}
+.contact__icon {
+  display: inline-block;
+  background-color: #d1fae5;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.contact__box {
+  display: flex;
+  margin-top: 16px 0 0;
+}
+.contact__info {
+  font-size: 14px;
+  line-height: 20px;
+}
+.contact__right {
+  padding: 24px;
+  box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px;
+  box-sizing: border-box;
+  margin-left: 128px;
+  border-radius: 8px;
+}
+.contact__form--container {
+  display: flex;
+  padding-top: 8px;
+  padding-bottom: 5px;
+  padding-left: 12px;
+  padding-right: 12px;
+  border-width: 1px;
+}
+.contact__form--input {
+  border-radius: 8px;
+  padding-top: 8px;
+  padding-bottom: 5px;
+  padding-left: 12px;
+  padding-right: 12px;
+  border-width: 1px;
+  margin: 8px;
+}
+.contact__form--btn {
+  width: 100%;
+}
+.contact__form--label {
+  display: block;
+}
+.contact__form--textarea {
+  font-size: 14px;
+  line-height: 20px;
+  padding: 24px;
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 16px;
+}
+/* workflow section styles */
+.workflow {
+  padding-top: 128px;
+  padding-bottom: 128px;
+}
+.workflow__title {
+  text-align: center;
+  margin-top: 64px;
+}
+.workflow__description {
+  text-align: center;
+  margin-top: 32px;
+}
+.workflow__btns {
+  text-align: center;
+  margin-top: 24px;
+}
+.workflow__text {
+  text-align: center;
+  margin-top: 24px;
 }
